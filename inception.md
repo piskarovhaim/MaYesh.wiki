@@ -10,7 +10,7 @@ This document will outline in detail the software architecture and design for th
 ### Risk Management
 | Sort By Priority  | Description Of Risk | Owner  | Possible Impact |Prob(%)  |Impact(L,M,H,VH) | Risk Code  |  Mitigation Plan/Contingency Plan  |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
-| 3  | Technology  | New Technology| Barak  |40 | M  | 3  | Take an online Mean course Build Prototype  |
+| 3  | New Technology  | Barak |  40 | M |  3 | Take an online Mean course Build Prototype  |
 | 2  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
