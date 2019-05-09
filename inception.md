@@ -12,3 +12,6 @@ This document will outline in detail the software architecture and design for th
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
 | 3  | Technology  | New Technology| Barak  |40 | M  | 3  | Take an online Mean course Build Prototype  |
 | Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Estimation  | Content Cell  | Content Cell  |Content Cell  | Content Cell  | Content Cell  | Content Cell  |
