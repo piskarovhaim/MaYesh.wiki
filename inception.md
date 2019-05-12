@@ -10,7 +10,7 @@ This document will outline in detail the software architecture and design for th
 ### Risk Management
 | Sort By Priority  | Description Of Risk | Owner  | Possible Impact |Prob(%)  |Impact(L,M,H,VH) | Risk Code  |  Mitigation Plan/Contingency Plan  |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
-| 3  | New Technology  | Barak | Development problems | 40 | M |  3 | Take an online Mean course Build Prototype  |
-| 2  | Client lack of confidence in his desires and needs  | Lidor  | Customer dissatisfaction  | 40  | H  | 3  | start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible  |
+| 2  | New Technology  | Barak | Development problems | 40 | M |  3 | Take an online Mean course Build Prototype  |
+| 3  | Client lack of confidence in his desires and needs  | Lidor  | Customer dissatisfaction  | 40  | H  | 3  | start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible  |
 | 5  | Time Shortage  | Yarin  | product quality  | 50  | H  | 2  | Expectations management with the client along the way, maintainance of realistic goals  |
 | 9  | Machines Breaking  | Haim  | Delay in schedule | 10  | L  | 4  | Back up all data & progress in GitHub  |
