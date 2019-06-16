@@ -10,5 +10,5 @@ This document will outline in detail the software architecture and design for th
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |
 | 1  | New Technology  | Barak | Development problems | 40 | M |  3 | Take an online Mean course Build Prototype  |
 | 2  | Client lack of confidence in his desires and needs  | Lidor  | Customer dissatisfaction  | 40  | H  | 3  | start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible  |
-|3  | Time Shortage  | Yarin  | product quality  | 50  | H  | 2  | Expectations management with the client along the way, maintainance of realistic goals  |
+|3  | Time Shortage  | Yarin  | Developer  | 50  | H  | 2  | Expectations management with the client along the way, maintainance of realistic goals  |
 | 4  | Machines Breaking  | Haim  | Delay in schedule | 10  | L  | 4  | Back up all data & progress in GitHub  |
